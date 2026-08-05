@@ -1,0 +1,234 @@
+{
+  "cocina-modulares": [
+    { "src": "/assets/img/productos/cocina/modulares/prod1.PNG", "name": "Modular 1", "price": 85000 },
+    { "src": "/assets/img/productos/cocina/modulares/prod2.PNG", "name": "Modular 2", "price": 110000 },
+    { "src": "/assets/img/productos/cocina/modulares/prod3.PNG", "name": "Modular 3", "price": 125000 },
+    { "src": "/assets/img/productos/cocina/modulares/prod4.PNG", "name": "Modular 4", "price": 155000 },
+    { "src": "/assets/img/productos/cocina/modulares/prod5.PNG", "name": "Modular 5", "price": 180000 },
+    { "src": "/assets/img/productos/cocina/modulares/prod6.PNG", "name": "Modular 6", "price": 210000 },
+    { "src": "/assets/img/productos/cocina/modulares/prod7.PNG", "name": "Modular 7", "price": 240000 }
+  ],
+  "cocina-barras-completas-rectas": [
+    { "src": "/assets/img/productos/cocina/barras_completas_rectas/prod1.PNG", "name": "Barra Completa Recta 1", "price": 180000 },
+    { "src": "/assets/img/productos/cocina/barras_completas_rectas/prod2.PNG", "name": "Barra Completa Recta 2", "price": 195000 },
+    { "src": "/assets/img/productos/cocina/barras_completas_rectas/prod3.PNG", "name": "Barra Completa Recta 3", "price": 220000 },
+    { "src": "/assets/img/productos/cocina/barras_completas_rectas/prod4.PNG", "name": "Barra Completa Recta 4", "price": 270000 },
+    { "src": "/assets/img/productos/cocina/barras_completas_rectas/prod5.PNG", "name": "Barra Completa Recta 5", "price": 300000 },
+    { "src": "/assets/img/productos/cocina/barras_completas_rectas/prod6.PNG", "name": "Barra Completa Recta 6", "price": 320000 }
+  ],
+  "cocina-bajo-barras": [
+    { "src": "/assets/img/productos/cocina/bajo_barras/prod1.PNG", "name": "Bajo Barra 1", "price": 125000 },
+    { "src": "/assets/img/productos/cocina/bajo_barras/prod2.PNG", "name": "Bajo Barra 2", "price": 140000 },
+    { "src": "/assets/img/productos/cocina/bajo_barras/prod3.PNG", "name": "Bajo Barra 3", "price": 150000 },
+    { "src": "/assets/img/productos/cocina/bajo_barras/prod4.PNG", "name": "Bajo Barra 4", "price": 185000 },
+    { "src": "/assets/img/productos/cocina/bajo_barras/prod5.PNG", "name": "Bajo Barra 5", "price": 230000 },
+    { "src": "/assets/img/productos/cocina/bajo_barras/prod6.PNG", "name": "Bajo Barra 6", "price": 245000 }
+  ],
+  "cocina-alzada-de-barra": [
+    { "src": "/assets/img/productos/cocina/alzada_de_barra/prod1.PNG", "name": "Alzada de Barra 1", "price": 85000 },
+    { "src": "/assets/img/productos/cocina/alzada_de_barra/prod2.PNG", "name": "Alzada de Barra 2", "price": 105000 },
+    { "src": "/assets/img/productos/cocina/alzada_de_barra/prod3.PNG", "name": "Alzada de Barra 3", "price": 115000 },
+    { "src": "/assets/img/productos/cocina/alzada_de_barra/prod4.PNG", "name": "Alzada de Barra 4", "price": 140000 },
+    { "src": "/assets/img/productos/cocina/alzada_de_barra/prod5.PNG", "name": "Alzada de Barra 5", "price": 159000 },
+    { "src": "/assets/img/productos/cocina/alzada_de_barra/prod6.PNG", "name": "Alzada de Barra 6", "price": 169000 }
+  ],
+  "cocina-portamicroondas": [
+    { "src": "/assets/img/productos/cocina/portamicroondas/prod1.PNG", "name": "Portamicroondas 1", "price": 95000 },
+    { "src": "/assets/img/productos/cocina/portamicroondas/prod2.PNG", "name": "Portamicroondas 2", "price": 99500 }
+  ],
+  "cocina-desayunadores-y-banquetas": [
+    { "src": "/assets/img/productos/cocina/desayunadores_y_banquetas/prod1.PNG", "name": "Desayunador y Banqueta 1", "price": 32000 },
+    { "src": "/assets/img/productos/cocina/desayunadores_y_banquetas/prod2.PNG", "name": "Desayunador y Banqueta 2", "price": 36000 },
+    { "src": "/assets/img/productos/cocina/desayunadores_y_banquetas/prod3.PNG", "name": "Desayunador y Banqueta 3", "price": 80000 },
+    { "src": "/assets/img/productos/cocina/desayunadores_y_banquetas/prod4.PNG", "name": "Desayunador y Banqueta 4", "price": 85000 },
+    { "src": "/assets/img/productos/cocina/desayunadores_y_banquetas/prod5.PNG", "name": "Desayunador y Banqueta 5", "price": 125000 }
+  ],
+  "cocina-despenseros": [
+    { "src": "/assets/img/productos/cocina/despenseros/prod1.PNG", "name": "Despensero 1", "price": 81000 },
+    { "src": "/assets/img/productos/cocina/despenseros/prod2.PNG", "name": "Despensero 2", "price": 79000 },
+    { "src": "/assets/img/productos/cocina/despenseros/prod3.PNG", "name": "Despensero 3", "price": 85000 },
+    { "src": "/assets/img/productos/cocina/despenseros/prod4.PNG", "name": "Despensero 4", "price": 110000 },
+    { "src": "/assets/img/productos/cocina/despenseros/prod5.PNG", "name": "Despensero 5", "price": 0 }
+  ],
+  "cocina-despenseros-cristaleros": [
+    { "src": "/assets/img/productos/cocina/despenseros_cristaleros/prod1.PNG", "name": "Despensero Cristalero 1", "price": 85000 },
+    { "src": "/assets/img/productos/cocina/despenseros_cristaleros/prod2.PNG", "name": "Despensero Cristalero 2", "price": 105000 },
+    { "src": "/assets/img/productos/cocina/despenseros_cristaleros/prod3.PNG", "name": "Despensero Cristalero 3", "price": 120000 },
+    { "src": "/assets/img/productos/cocina/despenseros_cristaleros/prod4.PNG", "name": "Despensero Cristalero 4", "price": 145000 },
+    { "src": "/assets/img/productos/cocina/despenseros_cristaleros/prod5.PNG", "name": "Despensero Cristalero 5", "price": 175000 }
+  ],
+  "mesadas-premium": [
+    { "src": "/assets/img/productos/piletas/premium/WhatsApp Image 2025-10-29 at 16.14.08.jpeg", "name": "Mesada Premium 1", "price": 260000 },
+    { "src": "/assets/img/productos/piletas/premium/WhatsApp Image 2025-10-29 at 16.14.09.jpeg", "name": "Mesada Premium 2", "price": 230000 },
+    { "src": "/assets/img/productos/piletas/premium/WhatsApp Image 2025-10-29 at 16.14.09 (1).jpeg", "name": "Mesada Premium 3", "price": 199000 },
+    { "src": "/assets/img/productos/piletas/premium/WhatsApp Image 2025-10-29 at 16.14.10.jpeg", "name": "Mesada Premium 4", "price": 150000 },
+    { "src": "/assets/img/productos/piletas/premium/WhatsApp Image 2025-10-29 at 16.14.10 (1).jpeg", "name": "Mesada Premium 5", "price": [155000, 160000] }
+  ],
+  "muebles-bajo-solo": [
+    { "src": "/assets/img/productos/muebles/bajo_solo/prod1.PNG", "name": "Bajo solo 1", "price": [105000, 110000] },
+    { "src": "/assets/img/productos/muebles/bajo_solo/prod2.PNG", "name": "Bajo solo 2", "price": [115000, 125000] },
+    { "src": "/assets/img/productos/muebles/bajo_solo/prod3.PNG", "name": "Bajo solo 3", "price": [140000, 155000] },
+    { "src": "/assets/img/productos/muebles/bajo_solo/prod4.PNG", "name": "Bajo solo 4", "price": 170000 },
+    { "src": "/assets/img/productos/muebles/bajo_solo/prod5.PNG", "name": "Bajo solo 5", "price": [105000, 110000] },
+    { "src": "/assets/img/productos/muebles/bajo_solo/prod6.PNG", "name": "Bajo solo 6", "price": [115000, 125000] },
+    { "src": "/assets/img/productos/muebles/bajo_solo/prod7.PNG", "name": "Bajo solo 7", "price": [140000, 155000] }
+  ],
+  "muebles-bajo-tapa-madera": [
+    { "src": "/assets/img/productos/muebles/bajo_tapa/prod1.PNG", "name": "Bajo con tapa de madera 1", "price": 126000 },
+    { "src": "/assets/img/productos/muebles/bajo_tapa/prod2.jpeg", "name": "Bajo con tapa de madera 2", "price": 133000 },
+    { "src": "/assets/img/productos/muebles/bajo_tapa/prod3.jpeg", "name": "Bajo con tapa de madera 3", "price": 145000 },
+    { "src": "/assets/img/productos/muebles/bajo_tapa/prod4.PNG", "name": "Bajo con tapa de madera 4", "price": 160000 },
+    { "src": "/assets/img/productos/muebles/bajo_tapa/prod5.PNG", "name": "Bajo con tapa de madera 5", "price": 170000 },
+    { "src": "/assets/img/productos/muebles/bajo_tapa/prod6.jpeg", "name": "Bajo con tapa de madera 6", "price": 180000 },
+    { "src": "/assets/img/productos/muebles/bajo_tapa/prod7.jpeg", "name": "Bajo con tapa de madera 7", "price": 215000 }
+  ],
+  "muebles-alacena-bajo-mesada-bacha-simple": [
+    { "src": "/assets/img/productos/mesadas/acero/bacha_simple_combo/prod1.PNG", "name": "Alacena + bajo mesada + bacha simple con mesada + griferia 1", "price": 275000 },
+    { "src": "/assets/img/productos/mesadas/acero/bacha_simple_combo/prod2.PNG", "name": "Alacena + bajo mesada + bacha simple con mesada + griferia 2", "price": 295000 },
+    { "src": "/assets/img/productos/mesadas/acero/bacha_simple_combo/prod3.PNG", "name": "Alacena + bajo mesada + bacha simple con mesada + griferia 3", "price": 325000 },
+    { "src": "/assets/img/productos/mesadas/acero/bacha_simple_combo/prod4.PNG", "name": "Alacena + bajo mesada + bacha simple con mesada + griferia 4", "price": 360000 },
+    { "src": "/assets/img/productos/mesadas/acero/bacha_simple_combo/prod5.PNG", "name": "Alacena + bajo mesada + bacha simple con mesada + griferia 5", "price": 399000 },
+    { "src": "/assets/img/productos/mesadas/acero/bacha_simple_combo/prod6.PNG", "name": "Alacena + bajo mesada + bacha simple con mesada + griferia 6", "price": 460000 }
+  ],
+  "muebles-bajo-mesada-bacha-simple": [
+    { "src": "/assets/img/productos/mesadas/acero/bajo_mesada_simple/prod1.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 1", "price": 250000 },
+    { "src": "/assets/img/productos/mesadas/acero/bajo_mesada_simple/prod2.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 2", "price": 260000 },
+    { "src": "/assets/img/productos/mesadas/acero/bajo_mesada_simple/prod3.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 3", "price": 280000 },
+    { "src": "/assets/img/productos/mesadas/acero/bajo_mesada_simple/prod4.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 4", "price": 290000 },
+    { "src": "/assets/img/productos/mesadas/acero/bajo_mesada_simple/prod5.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 5", "price": 345000 },
+    { "src": "/assets/img/productos/mesadas/acero/bajo_mesada_simple/prod6.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 6", "price": 370000 }
+  ],
+  "muebles-bajo-mesada-bacha-simple-mesada": [
+    { "src": "/assets/img/productos/mesadas/acero/mesada/prod1.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 1", "price": 140000 },
+    { "src": "/assets/img/productos/mesadas/acero/mesada/prod2.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 2", "price": 145000 },
+    { "src": "/assets/img/productos/mesadas/acero/mesada/prod3.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 3", "price": 155000 },
+    { "src": "/assets/img/productos/mesadas/acero/mesada/prod4.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 4", "price": 170000 },
+    { "src": "/assets/img/productos/mesadas/acero/mesada/prod5.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 5", "price": 190000 },
+    { "src": "/assets/img/productos/mesadas/acero/mesada/prod6.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 6", "price": 200000 }
+  ],
+  "combos": [
+    { "src": "/assets/img/productos/mesadas/marmolina/WhatsApp Image 2025-10-29 at 16.21.21.jpeg", "name": "Combo 1", "price": 275000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/WhatsApp Image 2025-10-29 at 16.21.22.jpeg", "name": "Combo 2", "price": 320000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/WhatsApp Image 2025-10-29 at 16.21.22 (1).jpeg", "name": "Combo 3", "price": [399000, 460000] },
+    { "src": "/assets/img/productos/mesadas/marmolina/WhatsApp Image 2025-10-29 at 16.21.22 (2).jpeg", "name": "Combo 4", "price": [290000, 305000] },
+    { "src": "/assets/img/productos/mesadas/marmolina/WhatsApp Image 2025-10-29 at 16.21.23.jpeg", "name": "Combo 5", "price": [450000, 499000] },
+    { "src": "/assets/img/productos/mesadas/marmolina/WhatsApp Image 2025-10-29 at 16.21.23 (1).jpeg", "name": "Combo 6", "price": [390000, 410000] },
+    { "src": "/assets/img/productos/mesadas/marmolina/WhatsApp Image 2025-10-29 at 16.21.23 (2).jpeg", "name": "Combo 7", "price": [340000, 350000] }
+  ],
+  "combos-alacena-bajo-mesada": [
+    { "src": "/assets/img/productos/mesadas/marmolina/sin_mesadas/prod1.PNG", "name": "Alacena+Bajo mesada 1", "price": [150000, 155000] },
+    { "src": "/assets/img/productos/mesadas/marmolina/sin_mesadas/prod2.PNG", "name": "Alacena+Bajo mesada 2", "price": [165000, 190000] },
+    { "src": "/assets/img/productos/mesadas/marmolina/sin_mesadas/prod3.PNG", "name": "Alacena+Bajo mesada 3", "price": [210000, 240000] },
+    { "src": "/assets/img/productos/mesadas/marmolina/sin_mesadas/prod4.PNG", "name": "Alacena+Bajo mesada 4", "price": 275000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/sin_mesadas/prod5.PNG", "name": "Alacena+Bajo mesada 5", "price": [150000, 155000] },
+    { "src": "/assets/img/productos/mesadas/marmolina/sin_mesadas/prod6.PNG", "name": "Alacena+Bajo mesada 6", "price": [165000, 190000] },
+    { "src": "/assets/img/productos/mesadas/marmolina/sin_mesadas/prod7.PNG", "name": "Alacena+Bajo mesada 7", "price": [210000, 240000] }
+  ],
+  "combos-tapa-madera": [
+    { "src": "/assets/img/productos/combos/tapas_madera/prod1.PNG", "name": "Tapa de madera 1", "price": 159000 },
+    { "src": "/assets/img/productos/combos/tapas_madera/prod2.png", "name": "Tapa de madera 2", "price": 165000 },
+    { "src": "/assets/img/productos/combos/tapas_madera/prod3.png", "name": "Tapa de madera 3", "price": 185000 },
+    { "src": "/assets/img/productos/combos/tapas_madera/prod4.PNG", "name": "Tapa de madera 4", "price": 205000 },
+    { "src": "/assets/img/productos/combos/tapas_madera/prod5.PNG", "name": "Tapa de madera 5", "price": 235000 },
+    { "src": "/assets/img/productos/combos/tapas_madera/prod6.PNG", "name": "Tapa de madera 6", "price": 260000 },
+    { "src": "/assets/img/productos/combos/tapas_madera/prod7.PNG", "name": "Tapa de madera 7", "price": 305000 }
+  ],
+  "mesadas-bacha-simple-mesada-griferia": [
+    { "src": "/assets/img/productos/mesadas/marmolina/Bacha_simple_combo/prod1.PNG", "name": "Bacha Simple Combo 1", "price": 275000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/Bacha_simple_combo/prod2.PNG", "name": "Bacha Simple Combo 2", "price": 290000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/Bacha_simple_combo/prod3.PNG", "name": "Bacha Simple Combo 3", "price": 305000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/Bacha_simple_combo/prod4.PNG", "name": "Bacha Simple Combo 4", "price": 340000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/Bacha_simple_combo/prod5.PNG", "name": "Bacha Simple Combo 5", "price": 365000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/Bacha_simple_combo/prod6.PNG", "name": "Bacha Simple Combo 6", "price": 399000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/Bacha_simple_combo/prod7.PNG", "name": "Bacha Simple Combo 7", "price": 460000 }
+  ],
+  "mesadas-bacha-doble-mesada-griferia": [
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_doble_combo/prod1.PNG", "name": "Bacha Doble Combo 1", "price": 320000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_doble_combo/prod2.PNG", "name": "Bacha Doble Combo 2", "price": 340000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_doble_combo/prod3.PNG", "name": "Bacha Doble Combo 3", "price": 350000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_doble_combo/prod4.PNG", "name": "Bacha Doble Combo 4", "price": 390000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_doble_combo/prod5.PNG", "name": "Bacha Doble Combo 5", "price": 410000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_doble_combo/prod6.PNG", "name": "Bacha Doble Combo 6", "price": 450000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_doble_combo/prod7.PNG", "name": "Bacha Doble Combo 7", "price": 499000 }
+  ],
+  "mesadas-bajo-mesada-mesada-doble-griferia": [
+    { "src": "/assets/img/productos/mesadas/marmolina/bajo_mesada_y_mesada_doble/prod1.PNG", "name": "Bajo mesada + mesada doble + griferia 1", "price": 320000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bajo_mesada_y_mesada_doble/prod2.PNG", "name": "Bajo mesada + mesada doble + griferia 2", "price": 330000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bajo_mesada_y_mesada_doble/prod3.PNG", "name": "Bajo mesada + mesada doble + griferia 3", "price": 350000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bajo_mesada_y_mesada_doble/prod4.PNG", "name": "Bajo mesada + mesada doble + griferia 4", "price": 365000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bajo_mesada_y_mesada_doble/prod5.PNG", "name": "Bajo mesada + mesada doble + griferia 5", "price": 390000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bajo_mesada_y_mesada_doble/prod6.PNG", "name": "Bajo mesada + mesada doble + griferia 6", "price": 430000 }
+  ],
+  "mesadas-bacha-simple-o-sin-bacha": [
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_simple/prod1.PNG", "name": "Bacha simple con mesada o mesada sin bacha 1 (0.80 cm)", "price": 150000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_simple/prod1.png", "name": "Bacha simple con mesada o mesada sin bacha 2 (1 mt)", "price": 155000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_simple/prod1.png", "name": "Bacha simple con mesada o mesada sin bacha 3 (1.20 mts)", "price": 160000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_simple/prod1.png", "name": "Bacha simple con mesada o mesada sin bacha 4 (1.40 mts)", "price": 175000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_simple/prod1.png", "name": "Bacha simple con mesada o mesada sin bacha 5 (1.60 mts)", "price": 180000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_simple/prod1.png", "name": "Bacha simple con mesada o mesada sin bacha 6 (1.80 mts)", "price": 190000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_simple/prod1.png", "name": "Bacha simple con mesada o mesada sin bacha 7 (2 mts)", "price": 210000 }
+  ],
+  "mesadas-bacha-doble-mesada": [
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_doble/prod1.PNG", "name": "Bacha doble con mesada 1 (1 mt)", "price": 210000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_doble/prod1.png", "name": "Bacha doble con mesada 2 (1.20 mts)", "price": 215000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_doble/prod1.png", "name": "Bacha doble con mesada 3 (1.40 mts)", "price": 225000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_doble/prod1.png", "name": "Bacha doble con mesada 4 (1.60 mts)", "price": 230000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_doble/prod1.png", "name": "Bacha doble con mesada 5 (1.80 mts)", "price": 240000 },
+    { "src": "/assets/img/productos/mesadas/marmolina/bacha_doble/prod1.png", "name": "Bacha doble con mesada 6 (2 mts)", "price": 260000 }
+  ],
+  "mesadas-madera-alacena-bajo-mesada-bacha-simple": [
+    { "src": "/assets/img/productos/mesadas/madera/mesada_simple_alacena/prod1.PNG", "name": "Alacena + bajo mesada + bacha simple con mesada + griferia 1", "price": 260000 },
+    { "src": "/assets/img/productos/mesadas/madera/mesada_simple_alacena/prod2.PNG", "name": "Alacena + bajo mesada + bacha simple con mesada + griferia 2", "price": 270000 },
+    { "src": "/assets/img/productos/mesadas/madera/mesada_simple_alacena/prod3.PNG", "name": "Alacena + bajo mesada + bacha simple con mesada + griferia 3", "price": 285000 },
+    { "src": "/assets/img/productos/mesadas/madera/mesada_simple_alacena/prod4.PNG", "name": "Alacena + bajo mesada + bacha simple con mesada + griferia 4", "price": 310000 },
+    { "src": "/assets/img/productos/mesadas/madera/mesada_simple_alacena/prod5.PNG", "name": "Alacena + bajo mesada + bacha simple con mesada + griferia 5", "price": 340000 },
+    { "src": "/assets/img/productos/mesadas/madera/mesada_simple_alacena/prod6.PNG", "name": "Alacena + bajo mesada + bacha simple con mesada + griferia 6", "price": 375000 },
+    { "src": "/assets/img/productos/mesadas/madera/mesada_simple_alacena/prod7.PNG", "name": "Alacena + bajo mesada + bacha simple con mesada + griferia 7", "price": 410000 }
+  ],
+  "mesadas-madera-alacena-bajo-mesada-bacha-doble": [
+    { "src": "/assets/img/productos/mesadas/madera/mesada_doble_alacena/prod1.PNG", "name": "Alacena + bajo mesada + bacha doble con mesada + griferia 1", "price": 295000 },
+    { "src": "/assets/img/productos/mesadas/madera/mesada_doble_alacena/prod2.PNG", "name": "Alacena + bajo mesada + bacha doble con mesada + griferia 2", "price": 310000 },
+    { "src": "/assets/img/productos/mesadas/madera/mesada_doble_alacena/prod3.PNG", "name": "Alacena + bajo mesada + bacha doble con mesada + griferia 3", "price": 335000 },
+    { "src": "/assets/img/productos/mesadas/madera/mesada_doble_alacena/prod4.PNG", "name": "Alacena + bajo mesada + bacha doble con mesada + griferia 4", "price": 365000 },
+    { "src": "/assets/img/productos/mesadas/madera/mesada_doble_alacena/prod5.PNG", "name": "Alacena + bajo mesada + bacha doble con mesada + griferia 5", "price": 399000 },
+    { "src": "/assets/img/productos/mesadas/madera/mesada_doble_alacena/prod5.PNG", "name": "Alacena + bajo mesada + bacha doble con mesada + griferia 6", "price": 399000 }
+  ],
+  "mesadas-madera-bajo-mesada-bacha-simple": [
+    { "src": "/assets/img/productos/mesadas/madera/bajo_mesada_simple/prod1.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 1", "price": 230000 },
+    { "src": "/assets/img/productos/mesadas/madera/bajo_mesada_simple/prod2.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 2", "price": 245000 },
+    { "src": "/assets/img/productos/mesadas/madera/bajo_mesada_simple/prod3.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 3", "price": 255000 },
+    { "src": "/assets/img/productos/mesadas/madera/bajo_mesada_simple/prod4.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 4", "price": 270000 },
+    { "src": "/assets/img/productos/mesadas/madera/bajo_mesada_simple/prod5.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 5", "price": 290000 },
+    { "src": "/assets/img/productos/mesadas/madera/bajo_mesada_simple/prod6.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 6", "price": 315000 },
+    { "src": "/assets/img/productos/mesadas/madera/bajo_mesada_simple/prod7.PNG", "name": "Bajo mesada + bacha simple con mesada + griferia 7", "price": 335000 }
+  ],
+  "mesadas-madera-bajo-mesada-bacha-doble": [
+    { "src": "/assets/img/productos/mesadas/madera/bajo_mesada_doble/prod1.PNG", "name": "Bajo mesada + bacha doble con mesada + griferia 1", "price": 270000 },
+    { "src": "/assets/img/productos/mesadas/madera/bajo_mesada_doble/prod2.PNG", "name": "Bajo mesada + bacha doble con mesada + griferia 2", "price": 280000 },
+    { "src": "/assets/img/productos/mesadas/madera/bajo_mesada_doble/prod3.PNG", "name": "Bajo mesada + bacha doble con mesada + griferia 3", "price": 295000 },
+    { "src": "/assets/img/productos/mesadas/madera/bajo_mesada_doble/prod4.PNG", "name": "Bajo mesada + bacha doble con mesada + griferia 4", "price": 310000 },
+    { "src": "/assets/img/productos/mesadas/madera/bajo_mesada_doble/prod5.PNG", "name": "Bajo mesada + bacha doble con mesada + griferia 5", "price": 340000 },
+    { "src": "/assets/img/productos/mesadas/madera/bajo_mesada_doble/prod5.PNG", "name": "Bajo mesada + bacha doble con mesada + griferia 6", "price": 340000 }
+  ],
+  "mesadas-madera-bacha-simple": [
+    { "src": "/assets/img/productos/mesadas/madera/bacha_simple/prod1.PNG", "name": "Bacha simple con mesada 1", "price": 125000 },
+    { "src": "/assets/img/productos/mesadas/madera/bacha_simple/prod2.PNG", "name": "Bacha simple con mesada 2", "price": 135000 },
+    { "src": "/assets/img/productos/mesadas/madera/bacha_simple/prod3.PNG", "name": "Bacha simple con mesada 3", "price": 140000 },
+    { "src": "/assets/img/productos/mesadas/madera/bacha_simple/prod4.PNG", "name": "Bacha simple con mesada 4", "price": 145000 },
+    { "src": "/assets/img/productos/mesadas/madera/bacha_simple/prod5.PNG", "name": "Bacha simple con mesada 5", "price": 150000 },
+    { "src": "/assets/img/productos/mesadas/madera/bacha_simple/prod6.PNG", "name": "Bacha simple con mesada 6", "price": 160000 },
+    { "src": "/assets/img/productos/mesadas/madera/bacha_simple/prod7.PNG", "name": "Bacha simple con mesada 7", "price": 165000 }
+  ],
+  "mesadas-madera-bacha-doble": [
+    { "src": "/assets/img/productos/mesadas/madera/bacha_doble/prod1.PNG", "name": "Bacha doble con mesada 1", "price": 160000 },
+    { "src": "/assets/img/productos/mesadas/madera/bacha_doble/prod2.PNG", "name": "Bacha doble con mesada 2", "price": 165000 },
+    { "src": "/assets/img/productos/mesadas/madera/bacha_doble/prod3.PNG", "name": "Bacha doble con mesada 3", "price": 170000 },
+    { "src": "/assets/img/productos/mesadas/madera/bacha_doble/prod4.PNG", "name": "Bacha doble con mesada 4", "price": 175000 },
+    { "src": "/assets/img/productos/mesadas/madera/bacha_doble/prod5.PNG", "name": "Bacha doble con mesada 5", "price": 190000 },
+    { "src": "/assets/img/productos/mesadas/madera/bacha_doble/prod6.PNG", "name": "Bacha doble con mesada 6", "price": 195000 }
+  ],
+  "mesadas-madera": [],
+  "mesadas-acero": []
+}
+
+
